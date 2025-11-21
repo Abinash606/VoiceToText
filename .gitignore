@@ -1,0 +1,81 @@
+# -------------------------
+# Python / Django
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.dll
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+develop-eggs/
+.eggs/
+parts/
+var/
+*.sqlite3
+db.sqlite3
+instance/
+.env
+.env.local
+*.log
+
+# Django specific
+staticfiles/
+media/
+media_root/
+static/
+*.pot
+*.mo
+
+# Virtual environment
+venv/
+ENV/
+.env.bak
+.env.*
+
+# VSCode
+.vscode/
+.code/
+
+# PyCharm
+.idea/
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+
+# -------------------------
+# Node / React Frontend
+# -------------------------
+frontend/node_modules/
+frontend/.parcel-cache/
+frontend/.turbo/
+frontend/.next/
+frontend/build/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/yarn-error.log
+frontend/npm-debug.log
+frontend/pnpm-debug.log
+
+# React artifacts
+*.cache/
+*.eslintcache
+*.DS_Store
+
+# -------------------------
+# OS Files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Render / Vercel Build
+# -------------------------
+.render/
+.vercel/
+
